@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-VIMS891216MNLGLR03
+VIMS891216MNLGLR03
